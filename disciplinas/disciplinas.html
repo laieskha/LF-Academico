@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1b0e" />
+    <title>Disciplinas | LF Acadêmico</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="disciplinas.css" />
+  </head>
+
+  <body class="agrotech-inner-page">
+    <button
+      class="botao-menu-celular"
+      type="button"
+      id="mobileMenuToggle"
+      aria-label="Abrir menu de navegação"
+      aria-expanded="false"
+      aria-controls="barra-lateral"
+    >
+      <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#menu"></use></svg>
+    </button>
+    <div id="sidebarBackdrop" class="fundo-menu-lateral" hidden></div>
+
+    <aside class="barra-lateral" id="barra-lateral" aria-label="Navegação da LF Acadêmico">
+      <a href="../index.html" class="marca" aria-label="LF Acadêmico — Início">
+        <img
+          src="../img/logotipo.png"
+          alt="LF Acadêmico"
+          class="simbolo-marca"
+        />
+        <span class="area-nome-marca">
+          <strong class="nome-marca">Acadêmico</strong>
+          <small>AGRONOMIA E CONHECIMENTO</small>
+        </span>
+      </a>
+      <div class="navegacao-lateral">
+        <p class="rotulo-lateral">ESPAÇO ACADÊMICO</p>
+        <nav class="links-navegacao" aria-label="Menu principal">
+          <a class="link-navegacao" href="../index.html" data-nav="inicio">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#inicio"></use></svg>
+            <span>Início</span>
+          </a>
+          <a class="link-navegacao ativo" href="disciplinas.html" data-nav="disciplinas" aria-current="page">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#disciplinas"></use></svg>
+            <span>Disciplinas</span>
+            <span class="ponto-status-navegacao" aria-hidden="true"></span>
+          </a>
+          <a class="link-navegacao" href="../materia/materiais.html" data-nav="materiais">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#materiais"></use></svg>
+            <span>Materiais</span>
+          </a>
+          <a class="link-navegacao" href="../atlas/atlas.html" data-nav="atlas">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#atlas"></use></svg>
+            <span>Atlas</span>
+          </a>
+          <a class="link-navegacao" href="../sobre/sobre.html" data-nav="sobre">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#sobre"></use></svg>
+            <span>Sobre</span>
+          </a>
+        </nav>
+      </div>
+      <div class="parte-inferior-lateral">
+        <div class="mensagem-lateral">
+          <span class="etiqueta-mensagem-lateral">DO ESTUDO À PRÁTICA</span>
+          <strong>Conhecimento para cultivar o futuro.</strong>
+          <p>Explore a formação em Agronomia.</p>
+        </div>
+        <div class="rodape-lateral">
+          <span>LF Acadêmico</span>
+          <small>Aprender. Construir. Compartilhar.</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="estrutura-pagina">
+      <header class="cabecalho-superior">
+        <div class="titulo-superior">
+          <span>PLATAFORMA ACADÊMICA DE AGRONOMIA</span>
+          <p>Seu espaço para aprender e evoluir.</p>
+        </div>
+        <div class="selo-superior">
+          <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#check"></use></svg>
+          Graduação em Agronomia
+        </div>
+      </header>
+
+      <main>
+        <section class="sessao2">
+          <p class="etiqueta">Graduação em Agronomia</p>
+          <h1>Matriz Curricular</h1>
+          <p>
+            Explore as disciplinas organizadas por período. Encontre conteúdos,
+            materiais didáticos e recursos para complementar sua aprendizagem.
+          </p>
+        </section>
+
+        <section class="sessao-pesquisa">
+          <label for="pesquisa-disciplina">Pesquisar disciplina</label>
+          <input
+            type="search"
+            id="pesquisa-disciplina"
+            placeholder="Digite o nome da disciplina..."
+          />
+        </section>
+
+        <section class="sessao-periodos">
+          <h2>Períodos</h2>
+          <div id="filtros-periodos" class="filtros-periodos">
+            <!-- Os filtros serão gerados pelo JavaScript -->
+          </div>
+        </section>
+
+        <section class="sessao-disciplinas">
+          <div class="titulo-disciplinas">
+            <div>
+              <p class="etiqueta">Trilhas de conhecimento</p>
+              <h2 id="titulo-periodo">Todas as disciplinas</h2>
+            </div>
+            <p id="quantidade-disciplinas" aria-live="polite">Carregando disciplinas...</p>
+          </div>
+          <div id="lista-disciplinas" class="divCards">
+            <!-- Os cards serão gerados pelo JavaScript -->
+          </div>
+        </section>
+      </main>
+
+      <footer class="rodape-site">
+        <span>© 2026 LF Acadêmico · Conhecimento para cultivar o futuro.</span>
+        <span>Disciplinas de Agronomia</span>
+      </footer>
+    </div>
+
+    <script src="../navegacao.js" defer></script>
+    <script src="disciplinas.js" defer></script>
+  </body>
+</html>

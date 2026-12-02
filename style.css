@@ -1,0 +1,1082 @@
+/* Variáveis e estilos básicos compartilhados */
+:root {
+  --pagina: #ffffff;
+  --folha: #4f9307;
+  --floresta: #0b1b0e;
+  --salvia: #e6f1e2;
+  --borda: #cfe1cb;
+  --barra-lateral: var(--floresta);
+  --barra-lateral-ativa: var(--folha);
+  --escuro: #183924;
+  --mais-escuro: #0b2413;
+  --limao: var(--folha);
+  --suave: #647b65;
+  --branco: #ffffff;
+  --largura-barra-lateral: 250px;
+  --margem-conteudo: 30px;
+  --margem-direita-conteudo: 30px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 25px;
+}
+
+body {
+  margin: 0;
+  background: var(--pagina);
+  color: var(--escuro);
+  font: 400 14px/1.5 Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--folha);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.apenas-leitor-tela {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.icone {
+  display: inline-block;
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* Navegação lateral */
+.barra-lateral {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--largura-barra-lateral);
+  padding: 35px 17px 20px;
+  background: var(--barra-lateral);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  z-index: 50;
+}
+
+.marca {
+  margin: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  align-self: start;
+  text-decoration: none;
+  gap: 15px;
+}
+
+.simbolo-marca {
+  display: block;
+  width: 45px;
+  height: 45px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--salvia);
+  object-fit: contain;
+}
+
+.area-nome-marca {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.nome-marca {
+  font-size: 25px;
+  font-weight: 700;
+  color: rgb(255, 255, 255);
+  letter-spacing: 0.05em;
+}
+
+.area-nome-marca small {
+  margin-top: 4px;
+  font-size: 7px;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.navegacao-lateral {
+  margin-top: 50px;
+}
+
+.rotulo-lateral {
+  margin: 0 10px 25px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: 0.05em;
+}
+
+.links-navegacao {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.link-navegacao {
+  position: relative;
+  width: 100%;
+  min-height: 50px;
+  padding: 0 20px;
+  gap: 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.link-navegacao .icone {
+  width: 20px;
+  height: 20px;
+  color: #ffffff;
+}
+
+.link-navegacao.ativo {
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  background: var(--barra-lateral-ativa);
+}
+
+.link-navegacao.ativo .icone {
+  color: #ffffff;
+}
+
+.link-navegacao:hover:not(.ativo) {
+  background: oklab(100% 0 -0.00011 / 0.075);
+  color: rgb(255, 255, 255);
+}
+
+.ponto-status-navegacao {
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+  background: #00ff15;
+  margin-left: auto;
+}
+
+.parte-inferior-lateral {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: 700px;
+  justify-content: space-between;
+}
+
+.mensagem-lateral {
+  min-height: 180px;
+  background: #ffffff;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 22px 15px 20px;
+  margin: 0 4px;
+}
+
+.etiqueta-mensagem-lateral {
+  display: block;
+  color: #193f20;
+  font-weight: 700;
+  font-size: 9px;
+  margin-bottom: 17px;
+}
+
+.mensagem-lateral strong {
+  font-weight: 650;
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+.mensagem-lateral p {
+  margin: 16px 0 0;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.rodape-lateral {
+  border-top: 1px solid #ffffff;
+  padding: 17px 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.rodape-lateral small {
+  color: #ffffff;
+  font-size: 10px;
+}
+
+.botao-menu-celular,
+.fundo-menu-lateral {
+  display: none;
+}
+
+/* Cabeçalho, conteúdo e rodapé */
+.estrutura-pagina {
+  margin-left: var(--largura-barra-lateral);
+  padding: 27px var(--margem-direita-conteudo) 0 var(--margem-conteudo);
+  min-height: 100vh;
+}
+
+.cabecalho-superior {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 20px;
+}
+
+.titulo-superior > span {
+  display: block;
+  font-size: 10px;
+  font-weight: 650;
+  color: #193f20;
+  letter-spacing: 0.05em;
+}
+
+.titulo-superior > p {
+  margin: 5px 0 0;
+  font-weight: 600;
+  color: #193f20;
+  font-size: 18px;
+}
+
+.rotulo-secao {
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  font-weight: 750;
+  color: #193f20;
+}
+
+.topo-secao {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 19px;
+}
+
+.topo-secao h2 {
+  margin: 0 0 6px;
+  color: #193f20;
+  font-size: 23px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.topo-secao p {
+  color: #193f20;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.rodape-site {
+  min-height: 57px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 11px;
+  color: #193f20;
+}
+
+/* Ajustes responsivos da estrutura compartilhada */
+@media (max-width: 1320px) {
+  :root {
+    --largura-barra-lateral: 250px;
+    --margem-conteudo: 26px;
+    --margem-direita-conteudo: 26px;
+  }
+  .nome-marca {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1020px) {
+  :root {
+    --largura-barra-lateral: 250px;
+    --margem-conteudo: 20px;
+    --margem-direita-conteudo: 20px;
+  }
+  .quebra-desktop {
+    display: none;
+  }
+  .parte-inferior-lateral {
+    min-height: 410px;
+  }
+}
+
+@media (max-width: 740px) {
+  :root {
+    --margem-conteudo: 16px;
+    --margem-direita-conteudo: 16px;
+  }
+  .estrutura-pagina {
+    margin-left: 0;
+    padding: 70px 16px 0;
+  }
+  .botao-menu-celular {
+    display: grid;
+    position: fixed;
+    top: 18px;
+    left: 16px;
+    z-index: 80;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border: 1px solid #bfdfbb;
+    background: #f4fff0;
+    color: #1d5126;
+    border-radius: 10px;
+  }
+  .barra-lateral {
+    width: min(300px, 85vw);
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: 18px 0 40px rgba(0, 0, 0, 0.2);
+    padding-top: 76px;
+  }
+  .barra-lateral.aberto {
+    transform: translateX(0);
+  }
+  .fundo-menu-lateral:not([hidden]) {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    background: rgba(3, 18, 5, 0.55);
+  }
+  .cabecalho-superior {
+    min-height: 66px;
+    height: auto;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 10px;
+  }
+  .titulo-superior > span {
+    font-size: 8px;
+  }
+  .titulo-superior > p {
+    font-size: 14px;
+  }
+  .topo-secao {
+    margin-bottom: 20px;
+  }
+  .topo-secao h2 {
+    font-size: 21px;
+  }
+  .topo-secao p {
+    font-size: 12px;
+  }
+  .rodape-site {
+    padding: 16px 0;
+    flex-direction: column;
+    align-items: start;
+    gap: 7px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-height: 1100px) and (min-width: 1021px) {
+  .parte-inferior-lateral {
+    min-height: 370px;
+  }
+}
+
+@media (max-height: 930px) and (min-width: 741px) {
+  .mensagem-lateral {
+    display: none;
+  }
+  .parte-inferior-lateral {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 740px) {
+  .barra-lateral {
+    overflow-y: auto;
+  }
+  .parte-inferior-lateral {
+    min-height: 0;
+    margin-top: auto;
+    padding-top: 32px;
+  }
+  .mensagem-lateral {
+    display: none;
+  }
+}
+
+/* Ajustes específicos da página inicial */
+.agrotech-home .nome-marca {
+  font-size: 22px;
+}
+
+.agrotech-home .navegacao-lateral {
+  margin-top: 28px;
+}
+
+.agrotech-home .rotulo-lateral {
+  margin-bottom: 16px;
+}
+
+.agrotech-home .links-navegacao {
+  gap: 6px;
+}
+
+.agrotech-home .link-navegacao {
+  min-height: 46px;
+  padding: 0 16px;
+}
+
+.agrotech-home .mensagem-lateral {
+  min-height: 160px;
+  padding: 19px 15px;
+}
+
+.agrotech-home main {
+  display: block;
+  margin: 0;
+  padding: 0;
+  width: auto;
+}
+
+.agrotech-home main > section {
+  display: block;
+  padding: 0;
+  width: auto;
+}
+
+.agrotech-home header.cabecalho-superior {
+  align-items: flex-start;
+  background: transparent;
+  color: var(--escuro);
+  display: flex;
+  padding: 0;
+  width: auto;
+}
+
+.agrotech-home .navegacao-lateral {
+  margin-top: 28px;
+}
+
+.agrotech-home .rotulo-lateral {
+  margin-bottom: 14px;
+}
+
+.agrotech-home .links-navegacao {
+  gap: 5px;
+}
+
+.agrotech-home .link-navegacao {
+  min-height: 42px;
+  padding: 0 14px;
+}
+
+.agrotech-home .parte-inferior-lateral {
+  min-height: 0;
+}
+
+.agrotech-home .mensagem-lateral {
+  background: rgba(230, 241, 226, 0.13);
+  color: #ffffff;
+}
+
+.agrotech-home .mensagem-lateral strong,
+.agrotech-home .mensagem-lateral p {
+  color: #ffffff;
+}
+
+.agrotech-home .grade-materiais {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.agrotech-home .secao-materiais-home {
+  margin-top: 40px;
+}
+
+.agrotech-home .rodape-site {
+  background: transparent;
+  padding: 18px 0;
+}
+
+@media (max-width: 740px) {
+  .agrotech-home .navegacao-lateral {
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 385px) {
+  .agrotech-home .grade-materiais {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Layout compartilhado das páginas internas */
+.agrotech-inner-page {
+  --pagina: #ffffff;
+  --folha: #4f9307;
+  --floresta: #0b1b0e;
+  --salvia: #e6f1e2;
+  --barra-lateral: var(--floresta);
+  --barra-lateral-ativa: var(--folha);
+  --escuro: #183924;
+  --verde-escuro: var(--escuro);
+  --verde: #4f9307;
+  --verde-claro: var(--salvia);
+  --fundo: #ffffff;
+  --borda: #cfe1cb;
+  --largura-barra-lateral: 250px;
+  --margem-conteudo: 30px;
+  --margem-direita-conteudo: 30px;
+  min-height: 100vh;
+  background: var(--pagina);
+  color: var(--escuro);
+  font: 400 14px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.agrotech-inner-page h1,
+.agrotech-inner-page h2,
+.agrotech-inner-page h3 {
+  font-family: inherit;
+}
+
+.agrotech-inner-page .barra-lateral {
+  position: fixed;
+  inset: 0 auto 0 0;
+  z-index: 50;
+  display: flex;
+  width: var(--largura-barra-lateral);
+  flex-direction: column;
+  padding: 35px 17px 20px;
+  background: var(--barra-lateral);
+  color: #ffffff;
+}
+
+.agrotech-inner-page .marca {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 15px;
+  margin: 0 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.agrotech-inner-page .area-nome-marca {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.agrotech-inner-page .nome-marca {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.agrotech-inner-page .area-nome-marca small {
+  margin-top: 4px;
+  color: #ffffff;
+  font-size: 7px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.agrotech-inner-page .navegacao-lateral {
+  margin-top: 28px;
+}
+
+.agrotech-inner-page .rotulo-lateral {
+  margin: 0 10px 16px;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.agrotech-inner-page .links-navegacao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.agrotech-inner-page .link-navegacao {
+  display: flex;
+  position: relative;
+  align-items: center;
+  width: 100%;
+  min-height: 46px;
+  gap: 14px;
+  padding: 0 16px;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.agrotech-inner-page .link-navegacao .icone {
+  width: 20px;
+  height: 20px;
+  color: #ffffff;
+}
+
+.agrotech-inner-page .link-navegacao.ativo,
+.agrotech-inner-page .link-navegacao:hover {
+  background: var(--barra-lateral-ativa);
+  color: #ffffff;
+}
+
+.agrotech-inner-page .link-navegacao.ativo {
+  font-weight: 700;
+}
+
+.agrotech-inner-page .ponto-status-navegacao {
+  width: 9px;
+  height: 9px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: #00ff15;
+}
+
+.agrotech-inner-page .parte-inferior-lateral {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 22px;
+  margin-top: auto;
+}
+
+.agrotech-inner-page .mensagem-lateral {
+  min-height: 160px;
+  margin: 0 4px;
+  padding: 19px 15px;
+  border-radius: 14px;
+  background: rgba(230, 241, 226, 0.13);
+  color: #ffffff;
+}
+
+.agrotech-inner-page .etiqueta-mensagem-lateral {
+  display: block;
+  margin-bottom: 12px;
+  color: #c9efbc;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.agrotech-inner-page .mensagem-lateral strong {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.agrotech-inner-page .mensagem-lateral p {
+  margin: 12px 0 0;
+  color: #ffffff;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.agrotech-inner-page .rodape-lateral {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 15px 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.agrotech-inner-page .rodape-lateral small {
+  color: #ffffff;
+  font-size: 10px;
+}
+
+.agrotech-inner-page .estrutura-pagina {
+  min-height: 100vh;
+  margin-left: var(--largura-barra-lateral);
+  padding: 27px var(--margem-direita-conteudo) 0 var(--margem-conteudo);
+}
+
+.agrotech-inner-page header.cabecalho-superior {
+  display: flex;
+  height: 100px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0;
+  background: transparent;
+  color: var(--escuro);
+  width: auto;
+}
+
+.agrotech-inner-page .titulo-superior > span {
+  display: block;
+  color: #193f20;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+}
+
+.agrotech-inner-page .titulo-superior > p {
+  margin: 5px 0 0;
+  color: #193f20;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.agrotech-inner-page .selo-superior {
+  display: inline-flex;
+  min-height: 35px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+  padding: 0 18px;
+  border-radius: 40px;
+  background: var(--floresta);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.agrotech-inner-page .selo-superior .icone {
+  width: 15px;
+  height: 15px;
+  color: #b6e8a9;
+}
+
+.agrotech-inner-page main {
+  display: grid;
+  width: auto;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.agrotech-inner-page main > section {
+  display: flex;
+  width: auto;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 26px 30px;
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 6px 22px rgba(18, 53, 20, 0.04);
+}
+
+.agrotech-inner-page main > .sessao2 {
+  min-height: 270px;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 32px;
+  border: 0;
+  border-radius: 22px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 17, 7, 0.88),
+      rgba(5, 24, 9, 0.68) 48%,
+      rgba(3, 18, 6, 0.3) 100%
+    ),
+    url("img/fundo.jpg") center 42% / cover no-repeat;
+  box-shadow: 0 14px 34px rgba(18, 62, 22, 0.1);
+  color: #ffffff;
+  text-align: left;
+}
+
+.agrotech-inner-page .sessao2 .etiqueta {
+  display: inline-flex;
+  align-self: flex-start;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid rgba(166, 231, 150, 0.3);
+  border-radius: 25px;
+  background: rgba(8, 45, 18, 0.36);
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.agrotech-inner-page .sessao2 h1 {
+  max-width: 800px;
+  margin: 6px 0 0;
+  color: #ffffff;
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+
+.agrotech-inner-page .sessao2 p {
+  max-width: 820px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.agrotech-inner-page .sessao-pesquisa {
+  align-items: flex-start;
+  background: #ffffff;
+  text-align: left;
+}
+
+.agrotech-inner-page .sessao-pesquisa label {
+  color: #193f20;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.agrotech-inner-page .sessao-pesquisa input {
+  width: 100%;
+  max-width: 680px;
+  min-height: 46px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--escuro);
+}
+
+.agrotech-inner-page .sessao-periodos {
+  background: #ffffff;
+}
+
+.agrotech-inner-page .sessao-periodos h2 {
+  color: #193f20;
+  font-size: 20px;
+}
+
+.agrotech-inner-page .filtros-periodos {
+  gap: 8px;
+}
+
+.agrotech-inner-page .filtro-periodo {
+  min-height: 38px;
+  padding: 7px 14px;
+  border: 1px solid var(--borda);
+  border-radius: 9px;
+  background: #ffffff;
+  color: #193f20;
+  font-size: 12px;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.agrotech-inner-page .filtro-periodo[aria-pressed="true"],
+.agrotech-inner-page .filtro-periodo.ativo {
+  border-color: var(--folha);
+  background: var(--folha);
+  color: #ffffff;
+}
+
+.agrotech-inner-page .rodape-site {
+  display: flex;
+  min-height: 57px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 0;
+  background: transparent;
+  color: #193f20;
+  font-size: 11px;
+}
+
+.agrotech-inner-page .botao-menu-celular,
+.agrotech-inner-page .fundo-menu-lateral {
+  display: none;
+}
+
+@media (max-width: 1320px) {
+  .agrotech-inner-page {
+    --largura-barra-lateral: 250px;
+    --margem-conteudo: 26px;
+    --margem-direita-conteudo: 26px;
+  }
+}
+
+@media (max-width: 740px) {
+  .agrotech-inner-page .estrutura-pagina {
+    margin-left: 0;
+    padding: 70px 16px 0;
+  }
+  .agrotech-inner-page .botao-menu-celular {
+    position: fixed;
+    top: 18px;
+    left: 16px;
+    z-index: 80;
+    display: grid;
+    width: 40px;
+    height: 40px;
+    place-items: center;
+    border: 1px solid #bfdfbb;
+    border-radius: 10px;
+    background: #f4fff0;
+    color: #1d5126;
+  }
+  .agrotech-inner-page .barra-lateral {
+    width: min(300px, 85vw);
+    overflow-y: auto;
+    padding-top: 76px;
+    box-shadow: 18px 0 40px rgba(0, 0, 0, 0.2);
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+  }
+  .agrotech-inner-page .barra-lateral.aberto {
+    transform: translateX(0);
+  }
+  .agrotech-inner-page .fundo-menu-lateral:not([hidden]) {
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    display: block;
+    background: rgba(3, 18, 5, 0.55);
+  }
+  .agrotech-inner-page .navegacao-lateral {
+    margin-top: 28px;
+  }
+  .agrotech-inner-page .mensagem-lateral {
+    display: none;
+  }
+  .agrotech-inner-page .parte-inferior-lateral {
+    padding-top: 32px;
+  }
+  .agrotech-inner-page header.cabecalho-superior {
+    min-height: 66px;
+    height: auto;
+    align-items: center;
+    margin-bottom: 18px;
+    gap: 10px;
+  }
+  .agrotech-inner-page .titulo-superior > span {
+    font-size: 8px;
+  }
+  .agrotech-inner-page .titulo-superior > p {
+    font-size: 14px;
+  }
+  .agrotech-inner-page .selo-superior {
+    min-height: 30px;
+    gap: 6px;
+    padding: 0 10px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+  .agrotech-inner-page main {
+    gap: 14px;
+  }
+  .agrotech-inner-page main > section {
+    gap: 14px;
+    padding: 20px 17px;
+  }
+  .agrotech-inner-page main > .sessao2 {
+    min-height: 250px;
+    padding: 24px 20px;
+    background-position: 58% center;
+  }
+  .agrotech-inner-page .sessao2 h1 {
+    font-size: 27px;
+  }
+  .agrotech-inner-page .sessao2 p {
+    font-size: 13px;
+  }
+  .agrotech-inner-page .rodape-site {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 10px;
+  }
+}
+
+@media (max-height: 930px) and (min-width: 741px) {
+  .agrotech-inner-page .mensagem-lateral {
+    display: none;
+  }
+}
+
+@media (max-width: 385px) {
+  .agrotech-inner-page .selo-superior {
+    max-width: 40px;
+    overflow: hidden;
+    padding: 0 11px;
+    font-size: 0;
+  }
+  .agrotech-inner-page .selo-superior .icone {
+    width: 18px;
+    height: 18px;
+  }
+}

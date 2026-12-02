@@ -1,0 +1,49 @@
+/* Estilos da página Atlas */
+.agrotech-inner-page .sessao-atlas {
+  background: #ffffff;
+}
+
+.agrotech-inner-page .sessao-atlas h2 {
+  color: #193f20;
+  font-size: 20px;
+}
+
+.agrotech-inner-page .sessao-atlas .divCards {
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.agrotech-inner-page .sessao-atlas .card {
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(31, 72, 37, 0.06);
+  padding: 20px;
+}
+
+.agrotech-inner-page .sessao-atlas .card:hover {
+  transform: translateY(-3px);
+}
+
+.agrotech-inner-page .sessao-atlas > p {
+  color: #526b55;
+}
+
+.agrotech-inner-page .atlas-referencia {
+  color: #526b55;
+}
+
+.agrotech-inner-page .atlas-referencia a {
+  color: #326b2e;
+}
+
+@media (max-width: 1020px) {
+  .agrotech-inner-page .sessao-atlas .divCards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 740px) {
+  .agrotech-inner-page .sessao-atlas .divCards {
+    grid-template-columns: 1fr;
+  }
+}

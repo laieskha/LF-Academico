@@ -1,0 +1,169 @@
+/* Estilos do tópico Resultados */
+.painel-resultados,
+.painel-favoritos {
+  margin: 37px 0 0;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--borda);
+  box-shadow: 0 6px 22px rgba(18, 53, 20, 0.04);
+  border-radius: 18px;
+  padding: 30px 32px;
+}
+
+.painel-resultados h2,
+.painel-favoritos h2 {
+  margin: 6px 0;
+  font-size: 26px;
+}
+
+.titulo-resultados {
+  margin-bottom: 12px !important;
+}
+
+.painel-resultados .topo-secao p,
+.painel-favoritos .topo-secao p {
+  margin: 8px 0;
+  font-size: 13px;
+  color: #193f20;
+}
+
+.salvar-pesquisa {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 10px;
+  background: var(--folha);
+  color: #ffffff;
+  border: 1px solid var(--folha);
+  padding: 10px 14px;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.salvar-pesquisa .icone {
+  width: 16px;
+  height: 16px;
+}
+
+.salvar-pesquisa img.icone {
+  filter: brightness(0) invert(1);
+}
+
+.salvar-pesquisa.salvo {
+  background: #407c04;
+}
+
+.status-pesquisa {
+  font-size: 12px;
+  color: #193f20;
+  min-height: 20px;
+  margin: 8px 0 10px;
+}
+
+.resultados-google {
+  min-height: 90px;
+  overflow-wrap: anywhere;
+}
+
+.alternativas-pesquisa {
+  padding: 13px 14px;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #193f20;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.alternativas-pesquisa a {
+  color: #193f20;
+  font-weight: 650;
+}
+
+.lista-favoritos {
+  display: grid;
+  gap: 10px;
+}
+
+.linha-favorito {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 16px;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+}
+
+.linha-favorito button {
+  border: 0;
+  background: transparent;
+  color: #193f20;
+  font-weight: 600;
+}
+
+.remover-favorito {
+  color: #ff1e00 !important;
+}
+
+.favorito-vazio {
+  color: #193f20;
+  font-size: 13px;
+}
+
+@media (max-width: 740px) {
+  .painel-resultados,
+  .painel-favoritos {
+    padding: 19px 16px;
+  }
+  .titulo-resultados {
+    flex-direction: column;
+  }
+}
+
+.agrotech-home .atalho-favoritos {
+  display: inline-flex;
+  margin: 8px 0 0 2px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.resultados-google .gsc-control-cse,
+.resultados-google .gsc-control-wrapper-cse {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.resultados-google .gsc-webResult.gsc-result,
+.resultados-google .gsc-results .gsc-imageResult {
+  padding: 16px 8px !important;
+  border-bottom: 1px solid #e0ebe0 !important;
+  background: transparent !important;
+}
+
+.resultados-google .gs-title,
+.resultados-google .gs-title * {
+  color: #214c2d !important;
+  text-decoration: none !important;
+}
+
+.resultados-google .gs-title:hover,
+.resultados-google .gs-title:hover * {
+  text-decoration: underline !important;
+}
+
+.resultados-google .gsc-url-top,
+.resultados-google .gs-visibleUrl {
+  color: #4b7c49 !important;
+}
+
+.resultados-google .gsc-results .gsc-cursor-box .gsc-cursor-page {
+  color: #326b2e !important;
+}

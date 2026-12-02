@@ -1,0 +1,47 @@
+/* Estilos da página Materiais */
+.agrotech-inner-page .sessao-materiais {
+background: #ffffff;
+}
+
+.agrotech-inner-page .titulo-materiais {
+align-items: flex-start;
+  gap: 14px;
+}
+
+.agrotech-inner-page .titulo-materiais h2 {
+color: #193f20;
+  font-size: 22px;
+}
+
+.agrotech-inner-page .titulo-materiais > p {
+color: #526b55;
+  font-size: 12px;
+}
+
+.agrotech-inner-page .sessao-materiais .divCards {
+gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.agrotech-inner-page .sessao-materiais .card {
+border: 1px solid var(--borda);
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(31, 72, 37, 0.06);
+  padding: 20px;
+}
+
+.agrotech-inner-page .sessao-materiais .card:hover {
+transform: translateY(-3px);
+}
+
+@media (max-width: 1020px) {
+.agrotech-inner-page .sessao-materiais .divCards {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+
+@media (max-width: 740px) {
+.agrotech-inner-page .sessao-materiais .divCards {
+grid-template-columns: 1fr;
+}
+}

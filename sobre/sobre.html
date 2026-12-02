@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1b0e" />
+    <title>Sobre | LF Acadêmico</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="sobre.css" />
+  </head>
+
+  <body class="agrotech-inner-page">
+    <button
+      class="botao-menu-celular"
+      type="button"
+      id="mobileMenuToggle"
+      aria-label="Abrir menu de navegação"
+      aria-expanded="false"
+      aria-controls="barra-lateral"
+    >
+      <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#menu"></use></svg>
+    </button>
+    <div id="sidebarBackdrop" class="fundo-menu-lateral" hidden></div>
+
+    <aside class="barra-lateral" id="barra-lateral" aria-label="Navegação da LF Acadêmico">
+      <a href="../index.html" class="marca" aria-label="LF Acadêmico — Início">
+        <img
+          src="../img/logotipo.png"
+          alt="LF Acadêmico"
+          class="simbolo-marca"
+        />
+        <span class="area-nome-marca">
+          <strong class="nome-marca">Acadêmico</strong>
+          <small>AGRONOMIA E CONHECIMENTO</small>
+        </span>
+      </a>
+      <div class="navegacao-lateral">
+        <p class="rotulo-lateral">ESPAÇO ACADÊMICO</p>
+        <nav class="links-navegacao" aria-label="Menu principal">
+          <a class="link-navegacao" href="../index.html" data-nav="inicio">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#inicio"></use></svg>
+            <span>Início</span>
+          </a>
+          <a class="link-navegacao" href="../disciplinas/disciplinas.html" data-nav="disciplinas">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#disciplinas"></use></svg>
+            <span>Disciplinas</span>
+          </a>
+          <a class="link-navegacao" href="../materia/materiais.html" data-nav="materiais">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#materiais"></use></svg>
+            <span>Materiais</span>
+          </a>
+          <a class="link-navegacao" href="../atlas/atlas.html" data-nav="atlas">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#atlas"></use></svg>
+            <span>Atlas</span>
+          </a>
+          <a class="link-navegacao ativo" href="sobre.html" data-nav="sobre" aria-current="page">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#sobre"></use></svg>
+            <span>Sobre</span>
+            <span class="ponto-status-navegacao" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </div>
+      <div class="parte-inferior-lateral">
+        <div class="mensagem-lateral">
+          <span class="etiqueta-mensagem-lateral">DO ESTUDO À PRÁTICA</span>
+          <strong>Conhecimento para cultivar o futuro.</strong>
+          <p>Explore a formação em Agronomia.</p>
+        </div>
+        <div class="rodape-lateral">
+          <span>LF Acadêmico</span>
+          <small>Aprender. Construir. Compartilhar.</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="estrutura-pagina">
+      <header class="cabecalho-superior">
+        <div class="titulo-superior">
+          <span>PLATAFORMA ACADÊMICA DE AGRONOMIA</span>
+          <p>Seu espaço para aprender e evoluir.</p>
+        </div>
+        <div class="selo-superior">
+          <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#check"></use></svg>
+          Graduação em Agronomia
+        </div>
+      </header>
+
+      <main>
+        <section class="sessao2">
+          <p class="etiqueta">Sobre o projeto</p>
+          <h1>Aprender, construir e compartilhar.</h1>
+          <p>
+            O LF Acadêmico foi criado para apoiar estudantes de Agronomia na
+            organização dos estudos e no aprofundamento dos conhecimentos.
+          </p>
+        </section>
+
+        <section class="sobre-conteudo">
+          <h2>Conhecimento aplicado à formação</h2>
+          <p>
+            A plataforma reúne disciplinas, conteúdos programáticos, materiais
+            de consulta e recursos de apoio ao aprendizado. A proposta é
+            transformar temas estudados em sala em informações organizadas e
+            ferramentas simples para acompanhar a formação.
+          </p>
+          <p>
+            O projeto continua evoluindo com novos conteúdos e funcionalidades
+            voltados ao estudo de Agronomia.
+          </p>
+          <div class="acoes-pagina">
+            <a class="botao-pagina" href="../disciplinas/disciplinas.html">Explorar disciplinas</a>
+            <a class="botao-pagina secundario" href="../materia/materiais.html">Ver materiais</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="rodape-site">
+        <span>© 2026 LF Acadêmico · Conhecimento para cultivar o futuro.</span>
+        <span>Sobre o projeto</span>
+      </footer>
+    </div>
+
+    <script src="../navegacao.js" defer></script>
+  </body>
+</html>

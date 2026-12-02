@@ -1,0 +1,53 @@
+/* Estilos da página Sobre */
+.agrotech-inner-page .mensagem-em-breve {
+align-items: flex-start;
+  background: #f7fbf5;
+}
+
+.agrotech-inner-page .mensagem-em-breve h2 {
+color: #193f20;
+  font-size: 22px;
+}
+
+.agrotech-inner-page .mensagem-em-breve p {
+max-width: 680px;
+  color: #526b55;
+}
+
+.agrotech-inner-page .sobre-conteudo h2 {
+color: #193f20;
+  font-size: 21px;
+}
+
+.agrotech-inner-page .sobre-conteudo p {
+max-width: 820px;
+  color: #526b55;
+  line-height: 1.7;
+}
+
+.agrotech-inner-page .acoes-pagina {
+display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.agrotech-inner-page .botao-pagina {
+display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 16px;
+  border: 1px solid var(--folha);
+  border-radius: 10px;
+  background: var(--folha);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.agrotech-inner-page .botao-pagina.secundario {
+background: #ffffff;
+  color: #326b2e;
+}

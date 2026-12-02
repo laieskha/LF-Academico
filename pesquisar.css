@@ -1,0 +1,197 @@
+/* Estilos do tópico Pesquisar */
+.acoes-destaque {
+  max-width: 100%;
+}
+
+.formulario-pesquisa {
+  background: rgba(11, 27, 14, 0.72);
+  border: 1px solid rgba(164, 223, 148, 0.55);
+  border-radius: 11px;
+  padding: 10px 10px 10px 24px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 10px 32px rgba(0, 10, 5, 0.24);
+}
+
+.icone-pesquisa {
+  width: 22px;
+  height: 22px;
+  color: #ffffff;
+}
+
+.formulario-pesquisa input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: rgb(255, 255, 255);
+  font-size: 17px;
+  flex: 1;
+  padding: 12px 0;
+}
+
+.formulario-pesquisa input::placeholder {
+  color: #ffffff;
+  opacity: 1;
+}
+
+.formulario-pesquisa input::-webkit-search-cancel-button {
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+.botao-pesquisar {
+  border: 0;
+  flex-shrink: 0;
+  min-width: 276px;
+  height: 54px;
+  border-radius: 10px;
+  padding: 0 20px 0 24px;
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--limao);
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.botao-pesquisar:hover {
+  background: #407c04;
+  transform: translateY(-1px);
+}
+
+.botao-pesquisar .icone {
+  width: 18px;
+  height: 18px;
+}
+
+.linha-filtro-fontes {
+  margin-top: 17px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.rotulo-filtro {
+  color: rgb(255, 255, 255);
+  font-size: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.filtros-fontes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.botao-fonte {
+  min-width: 93px;
+  min-height: 37px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.73);
+  background: rgba(255, 255, 255, 0);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0 18px;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.botao-fonte:first-child {
+  min-width: 146px;
+}
+
+.botao-fonte:hover {
+  background: rgba(79, 147, 7, 0.72);
+}
+
+.botao-fonte.selecionado {
+  background: var(--folha);
+  color: #ffffff;
+  border-color: var(--folha);
+}
+
+.nota-destaque {
+  color: rgb(255, 255, 255);
+  font-size: 11px;
+  margin: 18px 0 0 2px;
+}
+
+@media (max-width: 1020px) {
+  .botao-pesquisar {
+    min-width: 210px;
+  }
+}
+
+@media (max-width: 740px) {
+  .formulario-pesquisa {
+    min-height: 60px;
+    height: auto;
+    padding: 9px 10px 9px 12px;
+    flex-wrap: wrap;
+    gap: 5px 10px;
+  }
+  .formulario-pesquisa input {
+    font-size: 13px;
+    width: calc(100% - 42px);
+    flex: 1;
+  }
+  .icone-pesquisa {
+    width: 20px;
+    height: 20px;
+  }
+  .botao-pesquisar {
+    width: 100%;
+    height: 45px;
+    min-width: 0;
+    justify-content: center;
+    font-size: 13px;
+  }
+  .botao-pesquisar .icone {
+    margin-left: auto;
+  }
+  .linha-filtro-fontes {
+    display: block;
+    margin-top: 14px;
+  }
+  .rotulo-filtro {
+    display: block;
+    margin-bottom: 8px;
+  }
+  .filtros-fontes {
+    gap: 7px;
+  }
+  .botao-fonte,
+  .botao-fonte:first-child {
+    min-width: 0;
+    min-height: 32px;
+    font-size: 10px;
+    padding: 0 12px;
+  }
+  .nota-destaque {
+    margin-top: 10px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 1320px) and (min-width: 1021px) {
+  .formulario-pesquisa {
+    height: 70px;
+  }
+  .botao-pesquisar {
+    min-width: 236px;
+    height: 52px;
+  }
+}

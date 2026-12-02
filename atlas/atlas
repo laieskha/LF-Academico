@@ -1,0 +1,51 @@
+<section class="conteudo">
+  <h2>Explore por assunto</h2>
+
+  <p>Selecione um tema para consultar os conteúdos.</p>
+
+  <div class="filtros">
+    <button class="filtro ativo" data-filtro="todos">Todos</button>
+    <button class="filtro" data-filtro="caracteristicas">
+      Características
+    </button>
+    <button class="filtro" data-filtro="classes">Classes</button>
+    <button class="filtro" data-filtro="fertilidade">Fertilidade</button>
+    <button class="filtro" data-filtro="calagem">Calagem</button>
+    <button class="filtro" data-filtro="gessagem">Gessagem</button>
+    <button class="filtro" data-filtro="adubacao">Adubação</button>
+  </div>
+
+  <div class="cards">
+    <article class="card" data-categoria="caracteristicas">
+      <h3>Características dos solos</h3>
+      <p>Formação e propriedades dos solos do Cerrado.</p>
+    </article>
+
+    <article class="card" data-categoria="classes">
+      <h3>Classes de solos</h3>
+      <p>Principais classes encontradas na região.</p>
+    </article>
+
+    <article class="card" data-categoria="fertilidade">
+      <h3>Fertilidade do solo</h3>
+      <p>Nutrientes e limitações químicas.</p>
+    </article>
+
+    <article class="card" data-categoria="calagem">
+      <h3>Calagem</h3>
+      <p>Correção da acidez do solo.</p>
+    </article>
+
+    <article class="card" data-categoria="gessagem">
+      <h3>Gessagem</h3>
+      <p>Uso do gesso agrícola.</p>
+    </article>
+
+    <article class="card" data-categoria="adubacao">
+      <h3>Adubação</h3>
+      <p>Reposição e manejo de nutrientes.</p>
+    </article>
+  </div>
+</section>
+
+<script src="js/atlas.js"></script>

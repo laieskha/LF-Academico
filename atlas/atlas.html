@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1b0e" />
+    <title>Atlas do Cerrado | LF Acadêmico</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="atlas.css" />
+  </head>
+
+  <body class="agrotech-inner-page">
+    <button
+      class="botao-menu-celular"
+      type="button"
+      id="mobileMenuToggle"
+      aria-label="Abrir menu de navegação"
+      aria-expanded="false"
+      aria-controls="barra-lateral"
+    >
+      <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#menu"></use></svg>
+    </button>
+    <div id="sidebarBackdrop" class="fundo-menu-lateral" hidden></div>
+
+    <aside class="barra-lateral" id="barra-lateral" aria-label="Navegação da LF Acadêmico">
+      <a href="../index.html" class="marca" aria-label="LF Acadêmico — Início">
+        <img
+          src="../img/logotipo.png"
+          alt="LF Acadêmico"
+          class="simbolo-marca"
+        />
+        <span class="area-nome-marca">
+          <strong class="nome-marca">Acadêmico</strong>
+          <small>AGRONOMIA E CONHECIMENTO</small>
+        </span>
+      </a>
+      <div class="navegacao-lateral">
+        <p class="rotulo-lateral">ESPAÇO ACADÊMICO</p>
+        <nav class="links-navegacao" aria-label="Menu principal">
+          <a class="link-navegacao" href="../index.html" data-nav="inicio">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#inicio"></use></svg>
+            <span>Início</span>
+          </a>
+          <a class="link-navegacao" href="../disciplinas/disciplinas.html" data-nav="disciplinas">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#disciplinas"></use></svg>
+            <span>Disciplinas</span>
+          </a>
+          <a class="link-navegacao" href="../materia/materiais.html" data-nav="materiais">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#materiais"></use></svg>
+            <span>Materiais</span>
+          </a>
+          <a class="link-navegacao ativo" href="atlas.html" data-nav="atlas" aria-current="page">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#atlas"></use></svg>
+            <span>Atlas</span>
+            <span class="ponto-status-navegacao" aria-hidden="true"></span>
+          </a>
+          <a class="link-navegacao" href="../sobre/sobre.html" data-nav="sobre">
+            <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#sobre"></use></svg>
+            <span>Sobre</span>
+          </a>
+        </nav>
+      </div>
+      <div class="parte-inferior-lateral">
+        <div class="mensagem-lateral">
+          <span class="etiqueta-mensagem-lateral">DO ESTUDO À PRÁTICA</span>
+          <strong>Conhecimento para cultivar o futuro.</strong>
+          <p>Explore a formação em Agronomia.</p>
+        </div>
+        <div class="rodape-lateral">
+          <span>LF Acadêmico</span>
+          <small>Aprender. Construir. Compartilhar.</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="estrutura-pagina">
+      <header class="cabecalho-superior">
+        <div class="titulo-superior">
+          <span>PLATAFORMA ACADÊMICA DE AGRONOMIA</span>
+          <p>Seu espaço para aprender e evoluir.</p>
+        </div>
+        <div class="selo-superior">
+          <svg class="icone" aria-hidden="true"><use href="../icones/navegacao.svg#check"></use></svg>
+          Graduação em Agronomia
+        </div>
+      </header>
+
+      <main>
+        <section class="sessao2">
+          <p class="etiqueta">Graduação em Agronomia</p>
+          <h1>Correção do Solo e Adubação no Cerrado</h1>
+          <p>
+            Este Atlas apresenta o método de correção do solo e adubação aplicado
+            aos solos do Cerrado, organizado por temas.
+          </p>
+        </section>
+
+        <section class="sessao-atlas">
+          <h2>Temas do método do Cerrado</h2>
+          <p>
+            Consulte características do solo, fertilidade, calagem, gessagem e
+            adubação no contexto do Cerrado.
+          </p>
+
+          <div class="filtros-periodos">
+            <button class="filtro filtro-periodo" type="button" data-filtro="todos" aria-pressed="true">
+              Todos
+            </button>
+            <button class="filtro filtro-periodo" type="button" data-filtro="caracteristicas" aria-pressed="false">
+              Características
+            </button>
+            <button class="filtro filtro-periodo" type="button" data-filtro="classes" aria-pressed="false">
+              Classes
+            </button>
+            <button class="filtro filtro-periodo" type="button" data-filtro="fertilidade" aria-pressed="false">
+              Fertilidade
+            </button>
+            <button class="filtro filtro-periodo" type="button" data-filtro="calagem" aria-pressed="false">
+              Calagem
+            </button>
+            <button class="filtro filtro-periodo" type="button" data-filtro="gessagem" aria-pressed="false">
+              Gessagem
+            </button>
+            <button class="filtro filtro-periodo" type="button" data-filtro="adubacao" aria-pressed="false">
+              Adubação
+            </button>
+          </div>
+
+          <div class="divCards">
+            <article class="card atlas-card" data-categoria="caracteristicas">
+              <h3>Características dos solos</h3>
+              <p>
+                A formação do solo envolve fatores como clima, relevo e material
+                de origem. Textura, profundidade e drenagem influenciam o uso da
+                água e as práticas de manejo.
+              </p>
+            </article>
+            <article class="card atlas-card" data-categoria="classes">
+              <h3>Classes de solos</h3>
+              <p>
+                A classificação organiza os solos conforme suas características.
+                Reconhecer a classe ajuda a identificar limitações e escolher
+                práticas de uso e conservação adequadas.
+              </p>
+            </article>
+            <article class="card atlas-card" data-categoria="fertilidade">
+              <h3>Fertilidade do solo</h3>
+              <p>
+                A fertilidade depende do equilíbrio entre nutrientes, acidez e
+                matéria orgânica. A análise do solo e as necessidades da cultura
+                orientam as recomendações.
+              </p>
+            </article>
+            <article class="card atlas-card" data-categoria="calagem">
+              <h3>Calagem</h3>
+              <p>
+                A aplicação de calcário corrige a acidez e fornece cálcio e
+                magnésio. A quantidade deve ser definida com base na análise do
+                solo e na cultura.
+              </p>
+            </article>
+            <article class="card atlas-card" data-categoria="gessagem">
+              <h3>Gessagem</h3>
+              <p>
+                O gesso agrícola fornece cálcio e enxofre e pode melhorar as
+                condições químicas do subsolo. Seu uso complementa a calagem e
+                deve seguir um diagnóstico.
+              </p>
+            </article>
+            <article class="card atlas-card" data-categoria="adubacao">
+              <h3>Adubação</h3>
+              <p>
+                A adubação repõe nutrientes conforme o solo e a cultura.
+                Planejar doses, épocas e formas de aplicação ajuda a evitar
+                desperdícios e desequilíbrios.
+              </p>
+            </article>
+          </div>
+
+          <p class="atlas-referencia">
+            <strong>Base do método:</strong>
+            <cite>Cerrado: correção do solo e adubação</cite>. 2ª edição, 8ª
+            impressão, 2017.
+            <a
+              href="../Cerrado-Correcao-solo-adubacao-ed-02-8a-impressao-2017.pdf"
+              target="_blank"
+              rel="noopener"
+            >
+              Abrir PDF
+            </a>
+          </p>
+        </section>
+      </main>
+
+      <footer class="rodape-site">
+        <span>© 2026 LF Acadêmico · Conhecimento para cultivar o futuro.</span>
+        <span>Método de correção e adubação do Cerrado</span>
+      </footer>
+    </div>
+
+    <script src="../navegacao.js" defer></script>
+    <script src="atlas.js" defer></script>
+  </body>
+</html>
